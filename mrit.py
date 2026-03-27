@@ -1,1 +1,1 @@
-print("Hello Chinnu Mannu")
+print("namaskara mrit")
